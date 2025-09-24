@@ -1,0 +1,228 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color:#ff7613;
+    --text-color:#727171;
+}
+html{
+    font-size: 10px;
+
+}
+body{
+    font-family: inter,sans-serif;
+    background-color: black;
+    color: white;
+}
+img{
+   /* width: 100%; */
+    width: 200px;        /* Image size adjust karo */
+  height: 200px;       /* Image size adjust karo */
+  border-radius: 50%;  /* Circular shape ke liye */
+  object-fit: cover; 
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.p_info{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-color);
+
+}
+.title{
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+.item_pretitle{
+    font-size: 1.4rem;
+    color: var(--text-color);
+    font-weight: 300;
+}
+.item_title{
+    color: white;
+    font-size: 1.6rem;
+    margin: 2rem 0;
+    font-weight: 500;
+}
+.item_sub{
+    color: var(--text-color);
+    font-size: 1.4rem;
+    font-weight:400;
+    margin-top: 1rem;
+}
+/*layout*/
+.container{
+    max-width: 1000%;
+    width: 90%;
+    margin: 0 auto;
+    padding: 5rem;
+    display: grid;
+    background: #070707;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+@media only screen and (max-width :768px){
+    .container{
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 7rem;
+        padding: 3rem;
+    }
+
+}
+.profile{
+    grid-column: 1/ -1;
+    margin-bottom: 2rem;
+}
+.grp1,.grp2{
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+}
+.grp3{
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+}
+.grp3>div{
+    flex: 1;
+}
+@media only screen and (max-width:768px){
+    .grp3{
+        flex-direction: column;
+    }
+}
+/*profile*/
+.profile_container{
+    display: flex;
+    gap: 2rem;
+}
+.profile_img{
+    max-width: 500px;
+    height: 10px;
+    
+
+}
+.first_name{
+    color: white;
+    font-weight: 200;
+    text-transform: uppercase;
+    display: block;
+    font-size: clamp(2rem,8vw,4rem);
+    margin-bottom: -0.8rem;
+}
+.last_name{
+    color: var(--primary-color);
+    font-weight: 700;
+    display: block;
+    text-transform: uppercase;
+    font-size: clamp(2.5rem, 15vw,7rem);
+}
+.pro_title{
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.downloadbtn{
+    display: block;
+    text-decoration: underline;
+    font-size: 1.6rem;
+    margin-top: 1rem;
+}
+.downloadbtn:hover{
+  color: var(--primary-color);
+}
+
+@media only screen and(max-width : 768px){
+    .profile_container{
+        flex-direction: column;
+    }
+}
+.skill_list{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    line-height: 2;
+}
+.ref_item{
+    margin-top: 2rem;
+}
+.refname{
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.egu_item{
+    margin-top: 2rem;
+
+
+}
+.certification_item{
+    margin-top: 2rem;
+}
+.exp_item{
+    margin-top: 2rem;
+}
+.award_item{
+    margin-top: 2rem;
+}
+.interest_all_items{
+    margin-top: 2rem;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.interest_item{
+    display: flex;
+    font-size: 1.5rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--text-color);
+}
+.interest_item svg{
+    width: 2rem;
+}
+.social_item{
+    margin-top: 1.5rem;
+    font-size: 1.5rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    justify-content: flex-start;
+    color: var(--text-color);
+}
+.social_item:hover{
+    color: var(--primary-color);
+}
+.social_item svg{
+    width: 2rem;
+}
+hr{
+    grid-column: 1/-1;
+    margin: 0 auto;
+    width: 80%;
+    margin-top: 5rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-top: 2px solid rgba(128, 128, 128, 0.228);
+}
+@media only screen and (max-width:168px){
+    hr{
+        margin: 0 auto;
+    }
+}
